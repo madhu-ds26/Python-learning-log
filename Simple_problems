@@ -1,0 +1,48 @@
+# Simple Python Practice Problems
+
+# 1. Variables & Strings
+# Create a variable college = "sathyabama university". Print:
+# - It in all uppercase
+# - It in title case
+# - The total number of characters (including the space)
+college = "sathyabama university"
+print(college.upper())
+print(college.title())
+print(len(college))
+
+# 2. Memory & Types
+# Assign a = 10, b = 10.5, and c = "10". Print the data type of each,
+# then convert c into an integer and print a + int(c).
+a = 10
+b = 10.5
+c = "10"
+print(type(a))
+print(type(b))
+print(type(c))
+print(a + int(c))
+
+# 3. Tuples
+# Create a tuple scores = (42, 36, 45, 49, 43). Print the first score,
+# the last score, and how many scores are in the tuple.
+score = (42, 36, 45, 49, 43)
+print(score[0])
+print(score[4])
+print(len(score))
+
+# 4. Sets
+# Convert both lists to sets to remove duplicates, then print the topics
+# that appear in both sets (intersection).
+day1 = ["variables", "strings", "tuples", "strings"]
+day2 = ["tuples", "sets", "dicts", "sets"]
+s1 = set(day1)
+s2 = set(day2)
+print(s1 & s2)
+
+# 5. Dictionaries
+# Create a dictionary called profile with keys "name", "branch", and "year".
+# Print only the "branch", add a new key "language" with value "Python",
+# and print the updated dictionary.
+profile = {"name": "madhu", "branch": "data science", "year": "2026"}
+print(profile["branch"])
+profile["language"] = "python"
+print(profile)
